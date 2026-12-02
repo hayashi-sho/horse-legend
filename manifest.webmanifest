@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "AOZORA. HORSE LEGEND v11.3",
+  "short_name": "HORSE LEGEND",
+  "description": "5スロットと世界線を安全に管理。保存検証、復元前ジャーナル、失敗時ロールバック、オフライン対応。",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071411",
+  "theme_color": "#102b24",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
